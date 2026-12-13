@@ -283,6 +283,19 @@ config:
   assistant: {}
 ```
 
+### MCP server
+
+Have a look at the [MCP server][mcp] page on how to configure the MCP server (`snipkit mcp`).
+
+```yaml title="config.yaml"
+version: 1.4.0
+config:
+  mcp:
+    allowExec: false
+    allowWrite: false
+    gitCommit: false
+```
+
 ### Managers
 
 Have a look at the [Managers][managers] page on how to configure managers.
@@ -308,4 +321,5 @@ home directory. If this directory is empty at the end of the cleanup process, it
 
 [managers]: ../managers/overview.md
 [assistant]: ../assistant/index.md
+[mcp]: ../mcp/index.md
 [themes]: themes.md

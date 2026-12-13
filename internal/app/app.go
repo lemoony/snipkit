@@ -1,6 +1,7 @@
 package app
 
 import (
+	"context"
 	"time"
 
 	"emperror.dev/errors"
@@ -48,6 +49,7 @@ type App interface {
 	Info()
 	AddManager()
 	SyncManager()
+	ServeMCP(ctx context.Context, version string)
 }
 
 // Option configures an App.

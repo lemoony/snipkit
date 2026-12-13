@@ -1,4 +1,4 @@
-version: 1.3.0
+version: 1.4.0
 config:
   style:
     # The theme defines the terminal colors used by Snipkit.
@@ -40,6 +40,13 @@ config:
         apiKeyEnv: foo-key
         # Custom API endpoint (optional, uses provider default if empty).
         endpoint: test.endpoint.com
+  mcp:
+    # If set to true, MCP clients may execute snippets via the exec_snippet tool. Default: false.
+    allowExec: false
+    # If set to true, MCP clients may create and modify snippets (save_snippet, edit_snippet, adapt_snippet). Only supported for the file system library. Default: false.
+    allowWrite: false
+    # If set to true, every snippet written via MCP is committed (only that file) if the library directory is a git work tree. Changes are never pushed. Default: false.
+    gitCommit: false
   manager:
     snippetsLab:
       # Set to true if you want to use SnippetsLab.

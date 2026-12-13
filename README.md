@@ -29,6 +29,7 @@
 ## Features
 
 - Generate new scripts with the help of SnipKit Assistant
+- Let AI agents search, render and (optionally) run your snippets via the built-in MCP server (`snipkit mcp`)
 - Load snippets from an external snippet manager (filtered by tags)
   - [SnippetsLab](https://www.renfei.org/snippets-lab/)
   - [Snip](https://github.com/Pictarine/macos-snippets)

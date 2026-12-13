@@ -264,7 +264,7 @@ func pruneComments(script string) string {
 	result := ""
 	for scanner.Scan() {
 		line := scanner.Text()
-		if hintRegex.MatchString(line) {
+		if isMetadataComment(line) {
 			continue
 		}
 		if result != "" {

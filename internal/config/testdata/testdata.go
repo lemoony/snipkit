@@ -24,7 +24,9 @@ const (
 	ConfigV120Providers = ConfigVersion("1.2.0-providers")
 	ConfigV130          = ConfigVersion("1.3.0")
 	ConfigV130Providers = ConfigVersion("1.3.0-providers")
-	Latest              = ConfigV130
+	ConfigV140          = ConfigVersion("1.4.0")
+	ConfigV140Providers = ConfigVersion("1.4.0-providers")
+	Latest              = ConfigV140
 
 	Example = ConfigVersion("example-config.yaml")
 )
