@@ -16,11 +16,11 @@ func Test_Migrate(t *testing.T) {
 	}{
 		{
 			from: testdata.ConfigV100,
-			to:   testdata.ConfigV130,
+			to:   testdata.ConfigV140,
 		},
 		{
 			from: testdata.ConfigV120Providers,
-			to:   testdata.ConfigV130Providers,
+			to:   testdata.ConfigV140Providers,
 		},
 	}
 

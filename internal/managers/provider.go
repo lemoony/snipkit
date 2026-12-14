@@ -21,6 +21,12 @@ type Provider interface {
 	AutoConfig(key model.ManagerKey, s *system.System) Config
 }
 
+// The file system library supports writing snippets.
+var (
+	_ SnippetWriter  = (*fslibrary.Manager)(nil)
+	_ SnippetLocator = (*fslibrary.Manager)(nil)
+)
+
 type providerImpl struct{}
 
 func NewBuilder() Provider {

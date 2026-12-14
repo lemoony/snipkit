@@ -54,4 +54,6 @@ nav:
     - Gemini: 'assistant/gemini.md'
     - Ollama: 'assistant/ollama.md'
     - OpenAI-Compatible: 'assistant/openai-compatible.md'
+  - MCP Server:
+    - Overview: 'mcp/index.md'
 

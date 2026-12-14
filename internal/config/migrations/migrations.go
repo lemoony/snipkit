@@ -8,10 +8,11 @@ import (
 	configV111 "github.com/lemoony/snipkit/internal/config/migrations/v111"
 	configV120 "github.com/lemoony/snipkit/internal/config/migrations/v120"
 	configV130 "github.com/lemoony/snipkit/internal/config/migrations/v130"
+	configV140 "github.com/lemoony/snipkit/internal/config/migrations/v140"
 )
 
 const (
-	Latest = configV130.VersionTo
+	Latest = configV140.VersionTo
 )
 
 func Migrate(config []byte) []byte {
@@ -32,6 +33,8 @@ func Migrate(config []byte) []byte {
 			config = configV120.Migrate(config)
 		case configV130.VersionFrom:
 			config = configV130.Migrate(config)
+		case configV140.VersionFrom:
+			config = configV140.Migrate(config)
 		case Latest:
 			return config
 		default:

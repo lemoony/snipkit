@@ -13,7 +13,6 @@ import (
 	"github.com/lemoony/snipkit/internal/model"
 	"github.com/lemoony/snipkit/internal/ui"
 	"github.com/lemoony/snipkit/internal/ui/uimsg"
-	"github.com/lemoony/snipkit/internal/utils/idutil"
 	"github.com/lemoony/snipkit/internal/utils/system"
 )
 
@@ -151,27 +150,7 @@ func (m *Manager) snippetsFromDir(dir string) []model.Snippet {
 			continue
 		}
 
-		snippet := snippetImpl{
-			id:   idutil.FormatSnippetID(filePath, idPrefix),
-			path: filePath,
-			tags: []string{},
-			contentFunc: func() string {
-				contents := string(m.system.ReadFile(filePath))
-				if m.config.HideTitleInPreview {
-					contents = pruneTitleHeader(strings.NewReader(contents))
-				}
-				return contents
-			},
-			titleFunc: func() string {
-				if m.config.LazyOpen {
-					return fileName
-				} else {
-					return m.getSnippetName(filePath)
-				}
-			},
-		}
-
-		result = append(result, &snippet)
+		result = append(result, m.newSnippet(filePath))
 	}
 
 	return result
